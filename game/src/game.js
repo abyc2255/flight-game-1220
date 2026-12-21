@@ -155,7 +155,7 @@ function blip(freq, dur, type = 'sine', vol = 0.08) {
 const chime = () => { blip(880, 0.18); setTimeout(() => blip(1318, 0.3), 90); };
 
 /* ---------- physics ---------- */
-const STALL = 24;             // m/s where the wing gives up
+const STALL = 23;             // m/s where the wing gives up (floats are draggy, wing is honest)
 function step(dt) {
   if (S.mode !== 'fly' || S.paused) return;
   S.runTime += dt;
